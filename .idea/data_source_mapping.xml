@@ -2,5 +2,6 @@
 <project version="4">
   <component name="DataSourcePerFileMappings">
     <file url="file://$PROJECT_DIR$/film_rental_rate_and_rating.sql" value="155a96a5-2bb8-4ca8-b44d-54da88eba9ea" />
+    <file url="file://$PROJECT_DIR$/northwindquestions.sql" value="155a96a5-2bb8-4ca8-b44d-54da88eba9ea" />
   </component>
 </project>
